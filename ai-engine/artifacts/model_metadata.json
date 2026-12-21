@@ -1,0 +1,37 @@
+{
+  "trained_at": "2026-12-21T07:20:54+00:00",
+  "target": "target_m_24h",
+  "question": "Will this region start a flare of class M or stronger within 24 hours?",
+  "is_24_hour_forecast": true,
+  "selected_model": "random_forest",
+  "decision_threshold": 0.474,
+  "split": {
+    "method": "by region, in time order; the latest 25% of regions are the test set",
+    "train": {
+      "rows": 8998,
+      "regions": 219,
+      "positive_regions": 102,
+      "from": "2010-07-12T10:35:26+00:00",
+      "to": "2015-12-08T18:23:24+00:00"
+    },
+    "test": {
+      "rows": 2860,
+      "regions": 73,
+      "positive_regions": 24,
+      "from": "2015-12-18T21:47:24+00:00",
+      "to": "2022-12-30T18:59:23+00:00"
+    },
+    "rows_left_out_at_boundary": 0
+  },
+  "model_sha256": "5b960db810dfd53387d9a7adede1636e8230126144d9077f4a4927f4d9cf89c9",
+  "dataset": {
+    "file": "labelled_dataset.csv",
+    "sha256": "a0803c030657fb993f4e5f49fdd618703c2cfaabbc0d5016bffe7d9fc838878b"
+  },
+  "random_seed": 42,
+  "versions": {
+    "python": "3.14.4",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2"
+  }
+}

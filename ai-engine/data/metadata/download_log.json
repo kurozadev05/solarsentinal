@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "hed",
+    "status": "ok",
+    "file": "hed/HED parameters.csv",
+    "source_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/The%20data%20for%20%20Prediction%20of%20Large%20Solar%20Flares%20Based%20on%20SHARP%20and%20HED%20Magnetic%20Field%20Parameters/HED%20parameters.csv",
+    "started_at": "2026-12-21T06:43:30Z",
+    "finished_at": "2026-12-21T06:43:31Z",
+    "final_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/The%20data%20for%20%20Prediction%20of%20Large%20Solar%20Flares%20Based%20on%20SHARP%20and%20HED%20Magnetic%20Field%20Parameters/HED%20parameters.csv",
+    "bytes": 869310,
+    "sha256": "4402f4c6de82af4e01f863367483be6e0d5c8897b7a9f171f1776e4fb6b546b2",
+    "source_checksum_verified": true,
+    "http_last_modified": null
+  },
+  {
+    "dataset": "hed",
+    "status": "ok",
+    "file": "hed/SHARP parameters.csv",
+    "source_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/The%20data%20for%20%20Prediction%20of%20Large%20Solar%20Flares%20Based%20on%20SHARP%20and%20HED%20Magnetic%20Field%20Parameters/SHARP%20parameters.csv",
+    "started_at": "2026-12-21T06:43:31Z",
+    "finished_at": "2026-12-21T06:43:31Z",
+    "final_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/The%20data%20for%20%20Prediction%20of%20Large%20Solar%20Flares%20Based%20on%20SHARP%20and%20HED%20Magnetic%20Field%20Parameters/SHARP%20parameters.csv",
+    "bytes": 1581160,
+    "sha256": "4b79f1ed63fac97829bfc969dfad35a117e9d55dc04b9d737f33721cb4a8f704",
+    "source_checksum_verified": true,
+    "http_last_modified": null
+  },
+  {
+    "dataset": "hed",
+    "status": "ok",
+    "file": "hed/README.md",
+    "source_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/README.md",
+    "started_at": "2026-12-21T06:43:31Z",
+    "finished_at": "2026-12-21T06:43:31Z",
+    "final_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/README.md",
+    "bytes": 2733,
+    "sha256": "e88dc7835d08ff7c08ebbcdaef9c9aa888b8fac6ede20b365bf8bb2ec8590666",
+    "source_checksum_verified": true,
+    "http_last_modified": null
+  },
+  {
+    "dataset": "hed",
+    "status": "ok",
+    "file": "hed/LICENSE",
+    "source_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/LICENSE",
+    "started_at": "2026-12-21T06:43:31Z",
+    "finished_at": "2026-12-21T06:43:31Z",
+    "final_url": "https://raw.githubusercontent.com/wangquanba/Solar-flare-prediction-model/9c8bda31f96abba549dfab6eed908c861324ab01/LICENSE",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "source_checksum_verified": true,
+    "http_last_modified": null
+  },
+  {
+    "dataset": "goes",
+    "status": "failed",
+    "file": null,
+    "source_url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/csv/",
+    "started_at": "2026-12-21T06:45:38Z",
+    "finished_at": "2026-12-21T06:45:38Z",
+    "error": "ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+  },
+  {
+    "dataset": "sharp",
+    "status": "failed",
+    "file": null,
+    "source_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/EBCFKM",
+    "started_at": "2026-12-21T06:45:39Z",
+    "finished_at": "2026-12-21T06:45:39Z",
+    "error": "ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
+  },
+  {
+    "dataset": "goes",
+    "status": "ok",
+    "file": "goes/s19950103_e20261213_v1-0-1/sci_xrsf-l2-flrpt_geo_s19950103_e20261213_v1-0-1.csv",
+    "source_url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/csv/sci_xrsf-l2-flrpt_geo_s19950103_e20261213_v1-0-1.csv",
+    "started_at": "2026-12-21T07:19:41Z",
+    "finished_at": "2026-12-21T07:20:27Z",
+    "final_url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/csv/sci_xrsf-l2-flrpt_geo_s19950103_e20261213_v1-0-1.csv",
+    "bytes": 12614379,
+    "sha256": "91a962c980517cf8319ec909d5c6fbde372f76a7901ccbccf79daf93a8ed4c0c",
+    "source_checksum_verified": false,
+    "http_last_modified": "Mon, 14 Dec 2026 09:03:04 GMT"
+  },
+  {
+    "dataset": "goes",
+    "status": "ok",
+    "file": "goes/s19950103_e20261213_v1-0-1/sci_xrsf-l2-flrpt_geo_metadata.json",
+    "source_url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/csv/sci_xrsf-l2-flrpt_geo_metadata.json",
+    "started_at": "2026-12-21T07:20:27Z",
+    "finished_at": "2026-12-21T07:20:28Z",
+    "final_url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/csv/sci_xrsf-l2-flrpt_geo_metadata.json",
+    "bytes": 8516,
+    "sha256": "00994bdb1d9b80c9cad4596cab306d0439db270cff1d516c9a7c7892c566a89c",
+    "source_checksum_verified": false,
+    "http_last_modified": "Mon, 14 Dec 2026 09:03:05 GMT"
+  }
+]

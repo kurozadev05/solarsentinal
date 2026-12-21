@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-21T07:20:28Z",
+  "status": "complete",
+  "configuration": {
+    "prediction_horizon_hours": 24.0,
+    "availability_lag_minutes": 12.0,
+    "label_window": "flare start in (prediction time, prediction time + horizon]",
+    "magnetic_time_scale": "tai (assumed: not documented by source)"
+  },
+  "rows": {
+    "hed": {
+      "input": 11440,
+      "discarded": {
+        "exact_duplicate": 410,
+        "conflicting_duplicate": 0,
+        "invalid_timestamp": 0,
+        "missing_active_region": 0,
+        "implausible_value": 0,
+        "no_feature_values": 0
+      },
+      "kept": 11030
+    },
+    "sharp_hed": {
+      "input": 11440,
+      "discarded": {
+        "exact_duplicate": 259,
+        "conflicting_duplicate": 0,
+        "invalid_timestamp": 0,
+        "missing_active_region": 0,
+        "implausible_value": 0,
+        "no_feature_values": 0
+      },
+      "kept": 11181
+    },
+    "cleaned_observations": 12524,
+    "labelled_dataset": {
+      "input": 12524,
+      "discarded": {
+        "label_window_outside_catalogue": 0,
+        "all_targets_uncertain": 0
+      },
+      "kept": 12524
+    }
+  },
+  "outputs": [
+    "cleaned_observations.csv",
+    "labelled_dataset.csv"
+  ],
+  "warnings": [
+    "The HED/SHARP release holds only the 24 hours before a chosen C, M or X flare. It has no quiet regions, so scores from it do not describe operational skill.",
+    "Split by active_region and by time, never by row: rows of a region overlap.",
+    "target_c_24h is severely imbalanced (11817 to 8)"
+  ],
+  "units": {
+    "TOTUSJH": "already in G2 m-1",
+    "TOTPOT": "already in erg cm-1",
+    "TOTUSJZ": "already in A",
+    "ABSNJZH": "already in G2 m-1",
+    "SAVNCPP": "already in A",
+    "USFLUX": "already in Mx",
+    "AREA_ACR": "already in microhemisphere",
+    "MEANPOT": "already in erg cm-3",
+    "R_VALUE": "already in log10(Mx)",
+    "SHRGT45": "already in percent",
+    "HED columns": "units not documented: left unchanged"
+  },
+  "active_regions": 296,
+  "flares": {
+    "rows": 82345,
+    "exact_duplicates_removed": 0,
+    "region_numbers_restored_to_five_digits": 31934,
+    "without_region_by_class": {
+      "B": 22543,
+      "C": 21067,
+      "M": 1131,
+      "X": 30,
+      "A": 15
+    }
+  },
+  "targets": {
+    "target_c_24h": {
+      "positive": 11817,
+      "negative": 8,
+      "uncertain": 699,
+      "regions_with_positive": 285
+    },
+    "target_m_24h": {
+      "positive": 5189,
+      "negative": 6669,
+      "uncertain": 666,
+      "regions_with_positive": 126
+    },
+    "target_x_24h": {
+      "positive": 843,
+      "negative": 11681,
+      "uncertain": 0,
+      "regions_with_positive": 20
+    }
+  }
+}

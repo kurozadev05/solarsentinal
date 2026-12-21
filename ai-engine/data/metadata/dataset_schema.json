@@ -1,0 +1,370 @@
+{
+  "note": "Expected structure, used by data/validation.py. 'range' is a wide plausibility range for catching unit errors, not an outlier filter. A null unit means the source does not document one.",
+  "verification": {
+    "hed": "columns and values checked against the collected files",
+    "sharp_hed": "columns and values checked against the collected files",
+    "goes_flare_report": "22 column names read from NCEI's 2008 CSV and metadata JSON on the web; not yet checked against a collected file",
+    "swan_sf": "not included: no file has been inspected, so no schema is claimed"
+  },
+  "tables": {
+    "hed": {
+      "files": "hed/HED parameters.csv",
+      "key": [
+        "AR",
+        "time"
+      ],
+      "time_range": [
+        "2010-05-01",
+        "2024-09-08"
+      ],
+      "summarize": [
+        "level"
+      ],
+      "columns": {
+        "AR": {
+          "type": "int",
+          "unit": null,
+          "range": [
+            1,
+            99999
+          ]
+        },
+        "level": {
+          "type": "category",
+          "allowed": [
+            "C",
+            "M",
+            "X"
+          ]
+        },
+        "time": {
+          "type": "time",
+          "time_format": "%Y%m%d%H%M"
+        },
+        "energy": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            1e+17,
+            1e+26
+          ]
+        },
+        "shear_mean": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            0,
+            180
+          ]
+        },
+        "uj_mean": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "uhc_mean": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            0,
+            10
+          ]
+        },
+        "GBH_MEAN": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            0,
+            0.01
+          ]
+        },
+        "ALP_MEAN": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            -100,
+            100
+          ]
+        }
+      }
+    },
+    "sharp_hed": {
+      "files": "hed/SHARP parameters.csv",
+      "key": [
+        "AR",
+        "time"
+      ],
+      "time_range": [
+        "2010-05-01",
+        "2024-09-08"
+      ],
+      "summarize": [
+        "Level"
+      ],
+      "columns": {
+        "AR": {
+          "type": "int",
+          "unit": null,
+          "range": [
+            1,
+            99999
+          ]
+        },
+        "Level": {
+          "type": "category",
+          "allowed": [
+            "C",
+            "M",
+            "X"
+          ]
+        },
+        "time": {
+          "type": "time",
+          "time_format": "%Y%m%d%H%M"
+        },
+        "TOTUSJH": {
+          "type": "float",
+          "unit": "G2 m-1",
+          "range": [
+            0,
+            100000.0
+          ]
+        },
+        "TOTPOT": {
+          "type": "float",
+          "unit": "erg cm-1",
+          "range": [
+            1e+20,
+            1e+26
+          ]
+        },
+        "TOTUSJZ": {
+          "type": "float",
+          "unit": "A",
+          "range": [
+            10000000000.0,
+            1e+16
+          ]
+        },
+        "ABSNJZH": {
+          "type": "float",
+          "unit": "G2 m-1",
+          "range": [
+            0,
+            100000.0
+          ]
+        },
+        "SAVNCPP": {
+          "type": "float",
+          "unit": "A",
+          "range": [
+            0,
+            1e+16
+          ]
+        },
+        "USFLUX": {
+          "type": "float",
+          "unit": "Mx",
+          "range": [
+            1e+19,
+            1e+24
+          ]
+        },
+        "AREA_ACR": {
+          "type": "float",
+          "unit": "microhemisphere",
+          "range": [
+            0,
+            100000.0
+          ]
+        },
+        "MEANPOT": {
+          "type": "float",
+          "unit": "erg cm-3",
+          "range": [
+            0,
+            1000000.0
+          ]
+        },
+        "R_VALUE": {
+          "type": "float",
+          "unit": "log10(Mx)",
+          "range": [
+            0,
+            7
+          ]
+        },
+        "SHRGT45": {
+          "type": "float",
+          "unit": "percent",
+          "range": [
+            0,
+            100
+          ]
+        }
+      }
+    },
+    "goes_flare_report": {
+      "files": "goes/*/sci_xrsf-l2-flrpt_geo_s*.csv",
+      "key": [
+        "flare_id",
+        "time"
+      ],
+      "time_range": [
+        "1995-01-01",
+        "2100-01-01"
+      ],
+      "flare_catalogue": true,
+      "summarize": [
+        "xrsb_irrad_source"
+      ],
+      "columns": {
+        "time": {
+          "type": "time",
+          "time_format": "%Y-%m-%d %H:%M:%S",
+          "unit": "UTC"
+        },
+        "start_time": {
+          "type": "time",
+          "time_format": "%Y-%m-%d %H:%M:%S",
+          "unit": "UTC"
+        },
+        "end_time": {
+          "type": "time",
+          "time_format": "%Y-%m-%d %H:%M:%S",
+          "unit": "UTC"
+        },
+        "flare_id": {
+          "type": "id"
+        },
+        "xrsb_irrad": {
+          "type": "float",
+          "unit": "W m-2",
+          "range": [
+            1e-09,
+            0.1
+          ]
+        },
+        "flare_class": {
+          "type": "class"
+        },
+        "xrsb_irrad_source": {
+          "type": "text"
+        },
+        "background_irrad": {
+          "type": "float",
+          "unit": "W m-2",
+          "range": [
+            1e-10,
+            0.01
+          ],
+          "nullable": true
+        },
+        "integrated_irrad_peak": {
+          "type": "float",
+          "unit": "J m-2",
+          "range": [
+            0,
+            1000.0
+          ],
+          "nullable": true
+        },
+        "integrated_irrad_end": {
+          "type": "float",
+          "unit": "J m-2",
+          "range": [
+            0,
+            1000.0
+          ],
+          "nullable": true
+        },
+        "flare_loc_swpc_hgs_lon": {
+          "type": "float",
+          "unit": "degree",
+          "range": [
+            -180,
+            180
+          ],
+          "nullable": true
+        },
+        "flare_loc_swpc_hgs_lat": {
+          "type": "float",
+          "unit": "degree",
+          "range": [
+            -90,
+            90
+          ],
+          "nullable": true
+        },
+        "flare_loc_swpc_source": {
+          "type": "text",
+          "nullable": true
+        },
+        "flare_loc_xrs_hgs_lon": {
+          "type": "float",
+          "unit": "degree",
+          "range": [
+            -180,
+            180
+          ],
+          "nullable": true
+        },
+        "flare_loc_xrs_hgs_lat": {
+          "type": "float",
+          "unit": "degree",
+          "range": [
+            -90,
+            90
+          ],
+          "nullable": true
+        },
+        "flare_loc_xrs_hpc_x": {
+          "type": "float",
+          "unit": "arcsec",
+          "range": [
+            -2500,
+            2500
+          ],
+          "nullable": true
+        },
+        "flare_loc_xrs_hpc_y": {
+          "type": "float",
+          "unit": "arcsec",
+          "range": [
+            -2500,
+            2500
+          ],
+          "nullable": true
+        },
+        "flare_loc_xrs_source": {
+          "type": "text",
+          "nullable": true
+        },
+        "sequential_flare_num": {
+          "type": "int",
+          "nullable": true
+        },
+        "event_id_swpc": {
+          "type": "id",
+          "nullable": true
+        },
+        "peak_saturated": {
+          "type": "flag",
+          "nullable": true
+        },
+        "active_region": {
+          "type": "float",
+          "unit": null,
+          "range": [
+            1,
+            99999
+          ],
+          "nullable": true
+        }
+      }
+    }
+  }
+}

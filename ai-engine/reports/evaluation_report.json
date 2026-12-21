@@ -1,0 +1,289 @@
+{
+  "trained_at": "2026-12-21T07:20:54+00:00",
+  "target": "target_m_24h",
+  "question": "Will this region start a flare of class M or stronger within 24 hours?",
+  "is_24_hour_forecast": true,
+  "selected_model": "random_forest",
+  "decision_threshold": 0.474,
+  "split": {
+    "method": "by region, in time order; the latest 25% of regions are the test set",
+    "train": {
+      "rows": 8998,
+      "regions": 219,
+      "positive_regions": 102,
+      "from": "2010-07-12T10:35:26+00:00",
+      "to": "2015-12-08T18:23:24+00:00"
+    },
+    "test": {
+      "rows": 2860,
+      "regions": 73,
+      "positive_regions": 24,
+      "from": "2015-12-18T21:47:24+00:00",
+      "to": "2022-12-30T18:59:23+00:00"
+    },
+    "rows_left_out_at_boundary": 0
+  },
+  "models": {
+    "logistic_regression": {
+      "validation_pr_auc_mean": 0.8565,
+      "validation_pr_auc_std": 0.0397,
+      "test": {
+        "samples": 2860,
+        "positive_share": 0.3231,
+        "precision": 0.5281,
+        "recall": 0.5292,
+        "f1": 0.5286,
+        "roc_auc": 0.7542,
+        "pr_auc": 0.6564,
+        "true_skill_statistic": 0.3035,
+        "brier_score": 0.1861,
+        "brier_score_of_climatology": 0.2415,
+        "brier_skill_score": 0.2293,
+        "confusion_matrix": {
+          "true_negative": 1499,
+          "false_positive": 437,
+          "false_negative": 435,
+          "true_positive": 489
+        }
+      },
+      "test_95_percent_interval_by_region": {
+        "precision": [
+          0.341,
+          0.717
+        ],
+        "recall": [
+          0.356,
+          0.714
+        ],
+        "f1": [
+          0.368,
+          0.674
+        ],
+        "roc_auc": [
+          0.639,
+          0.858
+        ],
+        "pr_auc": [
+          0.469,
+          0.804
+        ],
+        "true_skill_statistic": [
+          0.103,
+          0.519
+        ],
+        "brier_score": [
+          0.143,
+          0.232
+        ],
+        "brier_skill_score": [
+          0.044,
+          0.405
+        ]
+      },
+      "errors_at_last_observation": {
+        "regions": 73,
+        "missed_regions": [
+          12488,
+          12529,
+          12824,
+          12882,
+          12908,
+          12965,
+          13102,
+          13176
+        ],
+        "false_alarm_regions": [
+          12473,
+          12671,
+          12779,
+          12781,
+          12835,
+          12976,
+          12994,
+          13017,
+          13031,
+          13038,
+          13053,
+          13056,
+          13085,
+          13098,
+          13105,
+          13107,
+          13169
+        ]
+      }
+    },
+    "random_forest": {
+      "validation_pr_auc_mean": 0.8644,
+      "validation_pr_auc_std": 0.0295,
+      "test": {
+        "samples": 2860,
+        "positive_share": 0.3231,
+        "precision": 0.5419,
+        "recall": 0.658,
+        "f1": 0.5943,
+        "roc_auc": 0.7583,
+        "pr_auc": 0.6144,
+        "true_skill_statistic": 0.3925,
+        "brier_score": 0.1947,
+        "brier_score_of_climatology": 0.2415,
+        "brier_skill_score": 0.1935,
+        "confusion_matrix": {
+          "true_negative": 1422,
+          "false_positive": 514,
+          "false_negative": 316,
+          "true_positive": 608
+        }
+      },
+      "test_95_percent_interval_by_region": {
+        "precision": [
+          0.385,
+          0.718
+        ],
+        "recall": [
+          0.519,
+          0.8
+        ],
+        "f1": [
+          0.456,
+          0.725
+        ],
+        "roc_auc": [
+          0.639,
+          0.863
+        ],
+        "pr_auc": [
+          0.408,
+          0.786
+        ],
+        "true_skill_statistic": [
+          0.201,
+          0.582
+        ],
+        "brier_score": [
+          0.148,
+          0.243
+        ],
+        "brier_skill_score": [
+          -0.006,
+          0.381
+        ]
+      },
+      "errors_at_last_observation": {
+        "regions": 73,
+        "missed_regions": [
+          12488,
+          12529,
+          12882,
+          13102,
+          13176
+        ],
+        "false_alarm_regions": [
+          12473,
+          12544,
+          12671,
+          12779,
+          12781,
+          12835,
+          12907,
+          12976,
+          12994,
+          13017,
+          13031,
+          13038,
+          13053,
+          13055,
+          13056,
+          13085,
+          13098,
+          13105,
+          13153,
+          13169
+        ]
+      }
+    }
+  },
+  "random_forest_feature_importance": [
+    {
+      "feature": "hed_energy",
+      "pr_auc_loss": 0.0776,
+      "std": 0.0082
+    },
+    {
+      "feature": "sharp_meanpot",
+      "pr_auc_loss": 0.0199,
+      "std": 0.0023
+    },
+    {
+      "feature": "hed_uhc_mean",
+      "pr_auc_loss": 0.0152,
+      "std": 0.0017
+    },
+    {
+      "feature": "sharp_r_value",
+      "pr_auc_loss": 0.0107,
+      "std": 0.0066
+    },
+    {
+      "feature": "hed_gbh_mean",
+      "pr_auc_loss": 0.0087,
+      "std": 0.0017
+    },
+    {
+      "feature": "sharp_totpot",
+      "pr_auc_loss": 0.0049,
+      "std": 0.0038
+    },
+    {
+      "feature": "hed_uj_mean",
+      "pr_auc_loss": 0.0044,
+      "std": 0.0005
+    },
+    {
+      "feature": "hed_alp_mean",
+      "pr_auc_loss": -0.0011,
+      "std": 0.0012
+    },
+    {
+      "feature": "sharp_shrgt45",
+      "pr_auc_loss": -0.0016,
+      "std": 0.0011
+    },
+    {
+      "feature": "sharp_usflux",
+      "pr_auc_loss": -0.0026,
+      "std": 0.0012
+    },
+    {
+      "feature": "hed_shear_mean",
+      "pr_auc_loss": -0.003,
+      "std": 0.0011
+    },
+    {
+      "feature": "sharp_savncpp",
+      "pr_auc_loss": -0.0031,
+      "std": 0.0022
+    },
+    {
+      "feature": "sharp_area_acr",
+      "pr_auc_loss": -0.0058,
+      "std": 0.0013
+    },
+    {
+      "feature": "sharp_totusjz",
+      "pr_auc_loss": -0.0114,
+      "std": 0.0025
+    },
+    {
+      "feature": "sharp_totusjh",
+      "pr_auc_loss": -0.012,
+      "std": 0.0052
+    },
+    {
+      "feature": "sharp_absnjzh",
+      "pr_auc_loss": -0.0186,
+      "std": 0.0041
+    }
+  ],
+  "importance_note": "Shows what this model relies on, not what causes flares. Correlated features share importance, so each can look less important than it is."
+}

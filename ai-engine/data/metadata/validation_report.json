@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-21T06:49:33Z",
+  "datasets": {
+    "hed": "collected",
+    "goes": "not collected",
+    "sharp": "not collected"
+  },
+  "files": [
+    {
+      "file": "hed/HED parameters.csv",
+      "bytes": 869310,
+      "findings": [
+        {
+          "check": "duplicates",
+          "severity": "warning",
+          "message": "identical repeated rows",
+          "count": 410
+        }
+      ],
+      "records": 11440,
+      "columns": [
+        "AR",
+        "level",
+        "time",
+        "energy",
+        "shear_mean",
+        "uj_mean",
+        "uhc_mean",
+        "GBH_MEAN",
+        "ALP_MEAN"
+      ],
+      "level_counts": {
+        "C": 7560,
+        "M": 3440,
+        "X": 440
+      }
+    },
+    {
+      "file": "hed/LICENSE",
+      "bytes": 7048,
+      "findings": []
+    },
+    {
+      "file": "hed/README.md",
+      "bytes": 2733,
+      "findings": []
+    },
+    {
+      "file": "hed/SHARP parameters.csv",
+      "bytes": 1581160,
+      "findings": [
+        {
+          "check": "duplicates",
+          "severity": "warning",
+          "message": "identical repeated rows",
+          "count": 259
+        }
+      ],
+      "records": 11440,
+      "columns": [
+        "AR",
+        "Level",
+        "time",
+        "TOTUSJH",
+        "TOTPOT",
+        "TOTUSJZ",
+        "ABSNJZH",
+        "SAVNCPP",
+        "USFLUX",
+        "AREA_ACR",
+        "MEANPOT",
+        "R_VALUE",
+        "SHRGT45"
+      ],
+      "Level_counts": {
+        "C": 7560,
+        "M": 3440,
+        "X": 440
+      }
+    }
+  ],
+  "cross_checks": [
+    {
+      "check": "consistency",
+      "severity": "warning",
+      "message": "regions differ. Only HED: [11667, 11708, 12087, 12135, 12146, 12148, 12151, 12152, 12172, 12173]. Only SHARP: [11669, 11711, 12085, 12294, 12320, 12325, 12327, 12332, 12473, 12529]",
+      "count": 20
+    },
+    {
+      "check": "consistency",
+      "severity": "info",
+      "message": "unique (region, time) pairs present in both tables",
+      "count": 9687
+    },
+    {
+      "check": "units",
+      "severity": "warning",
+      "message": "HED free energy exceeds that of the whole region (TOTPOT)",
+      "count": 2
+    }
+  ]
+}

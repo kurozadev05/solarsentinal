@@ -1,0 +1,89 @@
+{
+  "features": [
+    "hed_energy",
+    "hed_shear_mean",
+    "hed_uj_mean",
+    "hed_uhc_mean",
+    "hed_gbh_mean",
+    "hed_alp_mean",
+    "sharp_totusjh",
+    "sharp_totpot",
+    "sharp_totusjz",
+    "sharp_absnjzh",
+    "sharp_savncpp",
+    "sharp_usflux",
+    "sharp_area_acr",
+    "sharp_meanpot",
+    "sharp_r_value",
+    "sharp_shrgt45"
+  ],
+  "dtype": "float",
+  "missing_values": "allowed: training median is used",
+  "build_with": "solar_ai.features.build_features",
+  "training_range": {
+    "hed_energy": [
+      2.67e+19,
+      1.78e+24
+    ],
+    "hed_shear_mean": [
+      7.097655,
+      96.227699
+    ],
+    "hed_uj_mean": [
+      1.9e-05,
+      0.067274
+    ],
+    "hed_uhc_mean": [
+      2.8e-05,
+      0.954411
+    ],
+    "hed_gbh_mean": [
+      2.6e-05,
+      0.000434
+    ],
+    "hed_alp_mean": [
+      -0.099972,
+      12.271077
+    ],
+    "sharp_totusjh": [
+      94.9651108,
+      12630.167
+    ],
+    "sharp_totpot": [
+      5.54e+21,
+      5.33e+24
+    ],
+    "sharp_totusjz": [
+      1780000000000.0,
+      240000000000000.0
+    ],
+    "sharp_absnjzh": [
+      0.038052082,
+      2947.46021
+    ],
+    "sharp_savncpp": [
+      21270077400.0,
+      102000000000000.0
+    ],
+    "sharp_usflux": [
+      8.88e+20,
+      1.57e+23
+    ],
+    "sharp_area_acr": [
+      33.3918419,
+      7071.08691
+    ],
+    "sharp_meanpot": [
+      1469.698,
+      25451.7598
+    ],
+    "sharp_r_value": [
+      0.0,
+      5.48082256
+    ],
+    "sharp_shrgt45": [
+      1.462,
+      65.9922867
+    ]
+  }
+}

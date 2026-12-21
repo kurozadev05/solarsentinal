@@ -1,0 +1,18 @@
+{
+  "hed_energy": 1.71e+22,
+  "hed_shear_mean": 65.18203,
+  "hed_uj_mean": 0.007894,
+  "hed_uhc_mean": 0.007814,
+  "hed_gbh_mean": 0.000115,
+  "hed_alp_mean": 0.01644,
+  "sharp_totusjh": 1709.45667,
+  "sharp_totpot": 5.5e+23,
+  "sharp_totusjz": 36700000000000.0,
+  "sharp_absnjzh": 24.3585968,
+  "sharp_savncpp": 8510000000000.0,
+  "sharp_usflux": 2.24e+22,
+  "sharp_area_acr": 1010.50916,
+  "sharp_meanpot": 11688.8613,
+  "sharp_r_value": 4.22094107,
+  "sharp_shrgt45": 51.7087517
+}
