@@ -1,0 +1,94 @@
+.layout {
+  display: grid;
+  grid-template: "header header" auto "scene panel" minmax(0, 1fr) "console panel" auto / minmax(0, 1fr) 25rem;
+  height: 100dvh;
+}
+
+.header {
+  grid-area: header;
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.header h1 {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.header p {
+  color: var(--ink-2);
+}
+
+.header a {
+  margin-left: auto;
+}
+
+.scene {
+  grid-area: scene;
+  position: relative;
+  min-height: 0;
+  background: #000;
+}
+
+.message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: var(--ink-2);
+}
+
+/* Dashed: the sign for everything that was not observed. */
+.banner {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.5rem 0.875rem;
+  border: 1.5px dashed var(--illustrative);
+  background: #000c;
+  color: var(--illustrative);
+}
+
+.console {
+  grid-area: console;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.panel {
+  grid-area: panel;
+  overflow-y: auto;
+  border-left: 1px solid var(--line);
+  background: var(--surface);
+}
+
+@media (max-width: 60rem) {
+  .layout {
+    grid-template: "header" auto "scene" 56svh "console" auto "panel" auto / minmax(0, 1fr);
+    height: auto;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .header p {
+    order: 3;
+    width: 100%;
+  }
+
+  .panel {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}
