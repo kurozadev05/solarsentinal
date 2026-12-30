@@ -1,0 +1,32 @@
+[
+ {
+  "time_tag": "2026-12-14T00:00:00",
+  "kp": 2.67,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-20T18:00:00",
+  "kp": 0.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-20T21:00:00",
+  "kp": 1.0,
+  "observed": "estimated",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-23T21:00:00",
+  "kp": 2.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-24T00:00:00",
+  "kp": 2.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ }
+]

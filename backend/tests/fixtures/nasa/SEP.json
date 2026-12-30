@@ -1,0 +1,19 @@
+[
+ {
+  "sepID": "2021-10-28T16:16:00-SEP-001",
+  "eventTime": "2021-10-28T16:16Z",
+  "instruments": [
+   {
+    "displayName": "STEREO A: IMPACT 13-100 MeV"
+   }
+  ],
+  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/SEP/18099/-1",
+  "linkedEvents": [
+   {
+    "activityID": "2021-10-28T15:17:00-FLR-001"
+   }
+  ],
+  "submissionTime": "2021-10-28T16:35Z",
+  "versionId": 1
+ }
+]

@@ -1,0 +1,118 @@
+.timeline {
+  padding: 0.75rem 1.25rem 0;
+}
+
+.timeline p span {
+  margin-left: 0.75rem;
+  color: var(--ink-2);
+}
+
+.track {
+  position: relative;
+  height: 4.75rem;
+  margin: 0 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--ink-2);
+}
+
+.day {
+  position: absolute;
+  top: 100%;
+  padding: 0.125rem 0 0 0.375rem;
+  border-left: 1px solid var(--ink-2);
+  font-size: 0.8125rem;
+  color: var(--ink-2);
+}
+
+.now {
+  position: absolute;
+  top: 0.25rem;
+  bottom: 0;
+  padding-left: 0.375rem;
+  border-left: 1px solid var(--ink);
+  font-size: 0.8125rem;
+}
+
+/* A thin solid bar inside a target wide enough for a finger. */
+.flare {
+  position: absolute;
+  bottom: 0;
+  width: 1.5rem;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  translate: -50% 0;
+  background: linear-gradient(var(--observed), var(--observed)) center / 3px 100% no-repeat;
+}
+
+.flare:hover {
+  background-size: 7px 100%;
+}
+
+.flare[aria-pressed="true"] {
+  background: linear-gradient(#fff, #fff) center / 9px 100% no-repeat;
+}
+
+.flare span {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  translate: -50% 0;
+  font-size: 0.8125rem;
+  color: var(--ink);
+}
+
+.flare span[data-crowded="true"] {
+  translate: -92% 0;
+}
+
+/* Marks for events without a strength: a diamond and a flag in a target of 1.5rem. */
+.cme,
+.alert {
+  position: absolute;
+  width: 1.5rem;
+  min-height: 1.5rem;
+  padding: 0;
+  border: 0;
+  translate: -50% 0;
+  background: none;
+}
+
+.cme {
+  bottom: -0.75rem;
+  z-index: 1;
+}
+
+.alert {
+  bottom: 1.25rem;
+}
+
+.cme::before,
+.alert::before {
+  position: absolute;
+  inset: 0.4375rem;
+  background: var(--observed);
+  content: "";
+}
+
+.cme::before {
+  rotate: 45deg;
+  border: 1px solid var(--surface);
+}
+
+.alert::before {
+  inset: 0.25rem 0.25rem 0.25rem 0.6875rem;
+  clip-path: polygon(0 0, 100% 25%, 15% 50%, 15% 100%, 0 100%);
+  background: var(--ink-2);
+}
+
+.cme:hover::before,
+.alert:hover::before,
+.cme[aria-pressed="true"]::before {
+  background: #fff;
+}
+
+@media (max-width: 40rem) {
+  .flare span[data-crowded="true"] {
+    display: none;
+  }
+}

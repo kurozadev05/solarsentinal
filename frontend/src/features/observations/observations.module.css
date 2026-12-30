@@ -1,0 +1,307 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.range {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.range label,
+.imageBar label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.range p {
+  margin-left: auto;
+  color: var(--ink-2);
+}
+
+.columns {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 19rem minmax(0, 1fr) 25rem;
+}
+
+@media (min-width: 75.01rem) {
+  .page {
+    height: 100dvh;
+  }
+
+  .columns {
+    min-height: 0;
+  }
+
+  .columns > * {
+    overflow-y: auto;
+  }
+}
+
+.events {
+  padding: 1rem 0 2rem;
+  border-right: 1px solid var(--line);
+}
+
+.events > p,
+.events > div {
+  margin: 0 1.25rem 1rem;
+}
+
+.filters {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0 1.25rem 1rem;
+  border: 0;
+}
+
+.filters legend {
+  padding: 0 0 0.25rem;
+  color: var(--ink-2);
+}
+
+.filters label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.filters span {
+  margin-left: auto;
+  color: var(--ink-2);
+}
+
+.filters input {
+  accent-color: var(--observed);
+}
+
+.day h2 {
+  position: sticky;
+  top: -1rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--surface);
+  font-size: 0.9375rem;
+}
+
+.day ul {
+  padding: 0;
+  list-style: none;
+}
+
+.day button {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  width: 100%;
+  padding: 0.375rem 1.25rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  text-align: left;
+}
+
+.day button:hover {
+  background: var(--raised);
+}
+
+.day button[aria-pressed="true"] {
+  background: var(--ink);
+}
+
+.day time {
+  color: var(--ink-2);
+}
+
+.day button[aria-pressed="true"] time {
+  color: inherit;
+}
+
+.center {
+  background: #000;
+}
+
+.imageBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.imageBar label,
+.imageBar select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.imageBar p {
+  color: var(--ink-2);
+}
+
+.figure {
+  margin: 0;
+}
+
+.figure img,
+.frame {
+  display: block;
+  width: 100%;
+  max-width: calc(100dvh - 18rem);
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0 auto;
+}
+
+.frame {
+  display: grid;
+  place-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: var(--ink-2);
+}
+
+.frame button {
+  margin-top: 1rem;
+}
+
+.figure figcaption {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem 1.25rem;
+  color: var(--ink-2);
+}
+
+.figure strong {
+  color: var(--observed);
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1rem 1.25rem 2rem;
+  border-left: 1px solid var(--line);
+}
+
+.side > section {
+  display: grid;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.side h2 {
+  font-size: 1.0625rem;
+}
+
+.details {
+  display: grid;
+  gap: 0.875rem;
+}
+
+.details h2 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.quiet {
+  color: var(--ink-2);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.message {
+  overflow-x: auto;
+  max-height: 20rem;
+  margin: 0;
+  padding: 0.75rem;
+  background: var(--raised);
+  font: inherit;
+  font-size: 0.8125rem;
+  white-space: pre-wrap;
+}
+
+.notice {
+  padding: 0.75rem 0.875rem;
+  background: var(--raised);
+}
+
+.notice button {
+  margin-top: 0.75rem;
+}
+
+.sources {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sources th,
+.sources td {
+  padding: 0.375rem 0.75rem 0.375rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-weight: 400;
+}
+
+.sources th {
+  color: var(--ink-2);
+}
+
+.sources small {
+  display: block;
+  color: var(--ink-2);
+  font-size: 0.8125rem;
+  overflow-wrap: anywhere;
+}
+
+.sources td[data-status="failing"],
+.sources td[data-status="pending"] {
+  color: var(--illustrative);
+}
+
+.sources td[data-status="ok"] {
+  color: var(--observed);
+}
+
+@media (max-width: 75rem) {
+  .columns {
+    grid-template-columns: 19rem minmax(0, 1fr);
+  }
+
+  .side {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+}
+
+@media (max-width: 48rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .center {
+    order: -1;
+  }
+
+  .events {
+    border-right: 0;
+  }
+
+  .range p {
+    margin-left: 0;
+  }
+}

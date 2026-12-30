@@ -1,0 +1,72 @@
+.layout {
+  display: grid;
+  grid-template: "header header" auto "scene panel" minmax(0, 1fr) "console panel" auto / minmax(0, 1fr) 25rem;
+  height: 100dvh;
+}
+
+.layout > header {
+  grid-area: header;
+}
+
+.day {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink);
+}
+
+.scene {
+  grid-area: scene;
+  position: relative;
+  min-height: 0;
+  background: #000;
+}
+
+.message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: var(--ink-2);
+}
+
+/* Dashed: the sign for everything that was not observed. */
+.banner {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.5rem 0.875rem;
+  border: 1.5px dashed var(--illustrative);
+  background: #000c;
+  color: var(--illustrative);
+}
+
+.console {
+  grid-area: console;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.panel {
+  grid-area: panel;
+  overflow-y: auto;
+  border-left: 1px solid var(--line);
+  background: var(--surface);
+}
+
+@media (max-width: 60rem) {
+  .layout {
+    grid-template: "header" auto "scene" 56svh "console" auto "panel" auto / minmax(0, 1fr);
+    height: auto;
+  }
+
+  .panel {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}

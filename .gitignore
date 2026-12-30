@@ -1,0 +1,94 @@
+# Secrets: commit only the .env.example templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+**/env/
+.pytest_cache/
+**/.pytest_cache/
+.ruff_cache/
+**/.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Backend caches
+backend/cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+**/node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.yarn/
+.parcel-cache/
+coverage/
+.turbo/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data, logs, and runtime files
+.cache/
+**/.cache/
+tmp/
+temp/
+*.log
+*.pid
+*.pid.lock
+*.seed
+*.swp
+*.swo
+.python-version
+scriptvideo/
+
+# Scientific data and trained models (large, reproducible)
+ai-engine/data/raw/*
+!ai-engine/data/raw/.gitkeep
+ai-engine/data/processed/*
+!ai-engine/data/processed/.gitkeep
+ai-engine/artifacts/*
+!ai-engine/artifacts/.gitkeep
+ai-engine/reports/*
+!ai-engine/reports/.gitkeep
+*.fits
+
+# OS / editor
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.idea/
+.vscode/

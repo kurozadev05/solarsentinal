@@ -1,0 +1,92 @@
+[
+ {
+  "activityID": "2021-10-28T15:53:00-CME-001",
+  "catalog": "M2M_CATALOG",
+  "startTime": "2021-10-28T15:53Z",
+  "instruments": [
+   {
+    "displayName": "SOHO: LASCO/C2"
+   },
+   {
+    "displayName": "SOHO: LASCO/C3"
+   }
+  ],
+  "sourceLocation": "S26E04",
+  "activeRegionNum": 12887,
+  "note": "",
+  "generalNoteKeywords": [
+   "3-part structure CME",
+   "Halo CME"
+  ],
+  "cmeAnalyses": [
+   {
+    "isMostAccurate": true,
+    "levelOfData": 0,
+    "time21_5": "2021-10-28T18:52Z",
+    "latitude": -17.0,
+    "longitude": 0.0,
+    "halfAngle": 49.0,
+    "speed": 1109.0,
+    "type": "O",
+    "featureCode": "SH",
+    "imageType": "running difference",
+    "measurementTechnique": "SWPC_CAT",
+    "tilt": null,
+    "minorHalfWidth": null,
+    "speedMeasuredAtHeight": null,
+    "submissionTime": "2022-09-22T00:55Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/18107/-1",
+    "enlilList": [
+     {
+      "modelCompletionTime": "2021-10-28T18:34Z",
+      "estimatedShockArrivalTime": "2021-10-30T17:15Z",
+      "au": 2.0
+     },
+     {
+      "modelCompletionTime": "2021-10-28T20:32Z",
+      "estimatedShockArrivalTime": "2021-10-30T16:54Z",
+      "au": 5.5
+     }
+    ]
+   },
+   {
+    "isMostAccurate": true,
+    "levelOfData": 0,
+    "time21_5": "2021-10-28T18:52Z",
+    "latitude": -17.0,
+    "longitude": 0.0,
+    "halfAngle": 49.0,
+    "speed": 1109.0,
+    "type": "O",
+    "featureCode": "LE",
+    "imageType": "running difference",
+    "measurementTechnique": "SWPC_CAT",
+    "tilt": null,
+    "minorHalfWidth": null,
+    "speedMeasuredAtHeight": null,
+    "submissionTime": "2022-09-22T00:55Z",
+    "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/18107/-1",
+    "enlilList": [
+     {
+      "modelCompletionTime": "2021-10-28T18:34Z",
+      "estimatedShockArrivalTime": "2021-10-30T17:15Z",
+      "au": 2.0
+     },
+     {
+      "modelCompletionTime": "2021-10-28T20:32Z",
+      "estimatedShockArrivalTime": "2021-10-30T16:54Z",
+      "au": 5.5
+     }
+    ]
+   }
+  ],
+  "linkedEvents": [
+   {
+    "activityID": "2021-10-28T15:17:00-FLR-001"
+   }
+  ],
+  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/18106/-1",
+  "submissionTime": "2022-09-21T17:45Z",
+  "versionId": 3
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "catalog": "M2M_CATALOG",
+  "activityID": "2021-10-30T12:00:00-IPS-001",
+  "location": "STEREO A",
+  "eventTime": "2021-10-30T12:00Z",
+  "instruments": [
+   {
+    "displayName": "STEREO A: IMPACT"
+   }
+  ],
+  "linkedEvents": [
+   {
+    "activityID": "2021-10-26T20:00:00-CME-001"
+   }
+  ],
+  "sentNotifications": null,
+  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/IPS/18129/-1",
+  "submissionTime": "2021-11-01T17:43Z",
+  "versionId": 3
+ }
+]

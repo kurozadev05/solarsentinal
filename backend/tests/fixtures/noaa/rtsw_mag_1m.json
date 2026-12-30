@@ -1,0 +1,29 @@
+[
+ {
+  "time_tag": "2026-12-20T22:01:00",
+  "active": false,
+  "source": "IMAP",
+  "bt": 4.74,
+  "bz_gse": -2.21,
+  "bz_gsm": -2.21,
+  "overall_quality": 0
+ },
+ {
+  "time_tag": "2026-12-20T22:01:00",
+  "active": true,
+  "source": "SOLAR1",
+  "bt": 4.69,
+  "bz_gse": -2.32,
+  "bz_gsm": -2.32,
+  "overall_quality": 0
+ },
+ {
+  "time_tag": "2026-12-20T22:01:00",
+  "active": false,
+  "source": "ACE",
+  "bt": -9999,
+  "bz_gse": -9999,
+  "bz_gsm": -9999,
+  "overall_quality": 0
+ }
+]

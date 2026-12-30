@@ -1,0 +1,42 @@
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  padding: 0.75rem 1.25rem 1rem;
+}
+
+.playback,
+.scenario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.scenario {
+  padding-left: 0.875rem;
+  border-left: 2px dashed var(--illustrative);
+}
+
+.hint {
+  color: var(--ink-2);
+}
+
+.controls .scrub {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  width: 11rem;
+  font-size: 0.8125rem;
+}
+
+.scrub input {
+  width: 100%;
+  accent-color: var(--illustrative);
+}

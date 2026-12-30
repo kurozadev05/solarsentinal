@@ -1,0 +1,17 @@
+{
+ "id": "138949032",
+ "date": "2021-10-28 15:34:41",
+ "name": "AIA 193",
+ "scale": 0.5960096990086103,
+ "width": 4096,
+ "height": 4096,
+ "refPixelX": 2048.5,
+ "refPixelY": 2048.5,
+ "offsetX": 0,
+ "offsetY": 0,
+ "rotation": 0,
+ "rsun": 1610.1163,
+ "dsun": 148602950000,
+ "sunCenterOffsetParams": [],
+ "layeringOrder": 1
+}

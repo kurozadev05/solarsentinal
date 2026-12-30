@@ -1,0 +1,26 @@
+[
+ {
+  "gstID": "2024-05-10T15:00:00-GST-001",
+  "startTime": "2024-05-10T15:00Z",
+  "allKpIndex": [
+   {
+    "observedTime": "2024-05-10T18:00Z",
+    "kpIndex": 7.67,
+    "source": "NOAA"
+   },
+   {
+    "observedTime": "2024-05-10T21:00Z",
+    "kpIndex": 8.67,
+    "source": "NOAA"
+   }
+  ],
+  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/GST/30693/-1",
+  "linkedEvents": [
+   {
+    "activityID": "2024-05-10T16:36:00-IPS-001"
+   }
+  ],
+  "submissionTime": "2024-05-10T18:44Z",
+  "versionId": 1
+ }
+]

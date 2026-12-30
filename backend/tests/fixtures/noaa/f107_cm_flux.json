@@ -1,0 +1,20 @@
+[
+ {
+  "time_tag": "2026-12-20T22:00:00",
+  "frequency": 2800,
+  "flux": 82.0,
+  "reporting_schedule": "Afternoon"
+ },
+ {
+  "time_tag": "2026-12-20T20:00:00",
+  "frequency": 2800,
+  "flux": 82.0,
+  "reporting_schedule": "Noon"
+ },
+ {
+  "time_tag": "2026-12-20T17:00:00",
+  "frequency": 2800,
+  "flux": 81.0,
+  "reporting_schedule": "Morning"
+ }
+]

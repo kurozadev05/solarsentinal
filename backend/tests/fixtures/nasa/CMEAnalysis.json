@@ -1,0 +1,25 @@
+[
+ {
+  "catalog": "M2M_CATALOG",
+  "isMostAccurate": true,
+  "time21_5": "2021-10-28T12:59Z",
+  "latitude": -11.0,
+  "longitude": -5.0,
+  "halfAngle": 40.0,
+  "speed": 282.0,
+  "type": "S",
+  "associatedCMEID": "2021-10-28T01:23:00-CME-001",
+  "associatedCMEstartTime": "2021-10-28T01:23Z",
+  "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/18094/-1",
+  "featureCode": "LE",
+  "dataLevel": "0",
+  "measurementTechnique": "SWPC_CAT",
+  "tilt": null,
+  "minorHalfWidth": null,
+  "speedMeasuredAtHeight": null,
+  "note": "",
+  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/18095/-1",
+  "submissionTime": "2021-10-28T13:00Z",
+  "versionId": 1
+ }
+]

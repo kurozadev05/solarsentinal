@@ -1,0 +1,18 @@
+.freshness {
+  color: var(--ink-2);
+  font-size: 0.8125rem;
+}
+
+.status {
+  color: var(--observed);
+}
+
+.status[data-status="stale"],
+.status[data-status="unavailable"],
+.error {
+  color: var(--illustrative);
+}
+
+.error {
+  display: block;
+}
